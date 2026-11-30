@@ -3331,7 +3331,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new OpenSession_argsStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new OpenSession_argsTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TOpenSessionReq req; // required
+    private @org.apache.thrift.annotation.Nullable TOpenSessionReq req; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -3439,9 +3439,8 @@ public class TCLIService {
       return this.req;
     }
 
-    public OpenSession_args setReq(@org.apache.thrift.annotation.Nullable TOpenSessionReq req) {
+    public void setReq(@org.apache.thrift.annotation.Nullable TOpenSessionReq req) {
       this.req = req;
-      return this;
     }
 
     public void unsetReq() {
@@ -3648,8 +3647,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -3725,7 +3722,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new OpenSession_resultStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new OpenSession_resultTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TOpenSessionResp success; // required
+    private @org.apache.thrift.annotation.Nullable TOpenSessionResp success; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -3833,9 +3830,8 @@ public class TCLIService {
       return this.success;
     }
 
-    public OpenSession_result setSuccess(@org.apache.thrift.annotation.Nullable TOpenSessionResp success) {
+    public void setSuccess(@org.apache.thrift.annotation.Nullable TOpenSessionResp success) {
       this.success = success;
-      return this;
     }
 
     public void unsetSuccess() {
@@ -4041,8 +4037,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -4118,7 +4112,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new CloseSession_argsStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new CloseSession_argsTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TCloseSessionReq req; // required
+    private @org.apache.thrift.annotation.Nullable TCloseSessionReq req; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -4226,9 +4220,8 @@ public class TCLIService {
       return this.req;
     }
 
-    public CloseSession_args setReq(@org.apache.thrift.annotation.Nullable TCloseSessionReq req) {
+    public void setReq(@org.apache.thrift.annotation.Nullable TCloseSessionReq req) {
       this.req = req;
-      return this;
     }
 
     public void unsetReq() {
@@ -4435,8 +4428,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -4512,7 +4503,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new CloseSession_resultStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new CloseSession_resultTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TCloseSessionResp success; // required
+    private @org.apache.thrift.annotation.Nullable TCloseSessionResp success; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -4620,9 +4611,8 @@ public class TCLIService {
       return this.success;
     }
 
-    public CloseSession_result setSuccess(@org.apache.thrift.annotation.Nullable TCloseSessionResp success) {
+    public void setSuccess(@org.apache.thrift.annotation.Nullable TCloseSessionResp success) {
       this.success = success;
-      return this;
     }
 
     public void unsetSuccess() {
@@ -4828,8 +4818,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -4905,7 +4893,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetInfo_argsStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetInfo_argsTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetInfoReq req; // required
+    private @org.apache.thrift.annotation.Nullable TGetInfoReq req; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -5013,9 +5001,8 @@ public class TCLIService {
       return this.req;
     }
 
-    public GetInfo_args setReq(@org.apache.thrift.annotation.Nullable TGetInfoReq req) {
+    public void setReq(@org.apache.thrift.annotation.Nullable TGetInfoReq req) {
       this.req = req;
-      return this;
     }
 
     public void unsetReq() {
@@ -5222,8 +5209,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -5299,7 +5284,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetInfo_resultStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetInfo_resultTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetInfoResp success; // required
+    private @org.apache.thrift.annotation.Nullable TGetInfoResp success; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -5407,9 +5392,8 @@ public class TCLIService {
       return this.success;
     }
 
-    public GetInfo_result setSuccess(@org.apache.thrift.annotation.Nullable TGetInfoResp success) {
+    public void setSuccess(@org.apache.thrift.annotation.Nullable TGetInfoResp success) {
       this.success = success;
-      return this;
     }
 
     public void unsetSuccess() {
@@ -5615,8 +5599,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -5692,7 +5674,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new ExecuteStatement_argsStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new ExecuteStatement_argsTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TExecuteStatementReq req; // required
+    private @org.apache.thrift.annotation.Nullable TExecuteStatementReq req; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -5800,9 +5782,8 @@ public class TCLIService {
       return this.req;
     }
 
-    public ExecuteStatement_args setReq(@org.apache.thrift.annotation.Nullable TExecuteStatementReq req) {
+    public void setReq(@org.apache.thrift.annotation.Nullable TExecuteStatementReq req) {
       this.req = req;
-      return this;
     }
 
     public void unsetReq() {
@@ -6009,8 +5990,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -6086,7 +6065,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new ExecuteStatement_resultStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new ExecuteStatement_resultTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TExecuteStatementResp success; // required
+    private @org.apache.thrift.annotation.Nullable TExecuteStatementResp success; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -6194,9 +6173,8 @@ public class TCLIService {
       return this.success;
     }
 
-    public ExecuteStatement_result setSuccess(@org.apache.thrift.annotation.Nullable TExecuteStatementResp success) {
+    public void setSuccess(@org.apache.thrift.annotation.Nullable TExecuteStatementResp success) {
       this.success = success;
-      return this;
     }
 
     public void unsetSuccess() {
@@ -6402,8 +6380,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -6479,7 +6455,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetTypeInfo_argsStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetTypeInfo_argsTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetTypeInfoReq req; // required
+    private @org.apache.thrift.annotation.Nullable TGetTypeInfoReq req; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -6587,9 +6563,8 @@ public class TCLIService {
       return this.req;
     }
 
-    public GetTypeInfo_args setReq(@org.apache.thrift.annotation.Nullable TGetTypeInfoReq req) {
+    public void setReq(@org.apache.thrift.annotation.Nullable TGetTypeInfoReq req) {
       this.req = req;
-      return this;
     }
 
     public void unsetReq() {
@@ -6796,8 +6771,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -6873,7 +6846,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetTypeInfo_resultStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetTypeInfo_resultTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetTypeInfoResp success; // required
+    private @org.apache.thrift.annotation.Nullable TGetTypeInfoResp success; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -6981,9 +6954,8 @@ public class TCLIService {
       return this.success;
     }
 
-    public GetTypeInfo_result setSuccess(@org.apache.thrift.annotation.Nullable TGetTypeInfoResp success) {
+    public void setSuccess(@org.apache.thrift.annotation.Nullable TGetTypeInfoResp success) {
       this.success = success;
-      return this;
     }
 
     public void unsetSuccess() {
@@ -7189,8 +7161,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -7266,7 +7236,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetCatalogs_argsStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetCatalogs_argsTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetCatalogsReq req; // required
+    private @org.apache.thrift.annotation.Nullable TGetCatalogsReq req; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -7374,9 +7344,8 @@ public class TCLIService {
       return this.req;
     }
 
-    public GetCatalogs_args setReq(@org.apache.thrift.annotation.Nullable TGetCatalogsReq req) {
+    public void setReq(@org.apache.thrift.annotation.Nullable TGetCatalogsReq req) {
       this.req = req;
-      return this;
     }
 
     public void unsetReq() {
@@ -7583,8 +7552,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -7660,7 +7627,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetCatalogs_resultStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetCatalogs_resultTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetCatalogsResp success; // required
+    private @org.apache.thrift.annotation.Nullable TGetCatalogsResp success; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -7768,9 +7735,8 @@ public class TCLIService {
       return this.success;
     }
 
-    public GetCatalogs_result setSuccess(@org.apache.thrift.annotation.Nullable TGetCatalogsResp success) {
+    public void setSuccess(@org.apache.thrift.annotation.Nullable TGetCatalogsResp success) {
       this.success = success;
-      return this;
     }
 
     public void unsetSuccess() {
@@ -7976,8 +7942,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -8053,7 +8017,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetSchemas_argsStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetSchemas_argsTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetSchemasReq req; // required
+    private @org.apache.thrift.annotation.Nullable TGetSchemasReq req; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -8161,9 +8125,8 @@ public class TCLIService {
       return this.req;
     }
 
-    public GetSchemas_args setReq(@org.apache.thrift.annotation.Nullable TGetSchemasReq req) {
+    public void setReq(@org.apache.thrift.annotation.Nullable TGetSchemasReq req) {
       this.req = req;
-      return this;
     }
 
     public void unsetReq() {
@@ -8370,8 +8333,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -8447,7 +8408,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetSchemas_resultStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetSchemas_resultTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetSchemasResp success; // required
+    private @org.apache.thrift.annotation.Nullable TGetSchemasResp success; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -8555,9 +8516,8 @@ public class TCLIService {
       return this.success;
     }
 
-    public GetSchemas_result setSuccess(@org.apache.thrift.annotation.Nullable TGetSchemasResp success) {
+    public void setSuccess(@org.apache.thrift.annotation.Nullable TGetSchemasResp success) {
       this.success = success;
-      return this;
     }
 
     public void unsetSuccess() {
@@ -8763,8 +8723,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -8840,7 +8798,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetTables_argsStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetTables_argsTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetTablesReq req; // required
+    private @org.apache.thrift.annotation.Nullable TGetTablesReq req; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -8948,9 +8906,8 @@ public class TCLIService {
       return this.req;
     }
 
-    public GetTables_args setReq(@org.apache.thrift.annotation.Nullable TGetTablesReq req) {
+    public void setReq(@org.apache.thrift.annotation.Nullable TGetTablesReq req) {
       this.req = req;
-      return this;
     }
 
     public void unsetReq() {
@@ -9157,8 +9114,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -9234,7 +9189,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetTables_resultStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetTables_resultTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetTablesResp success; // required
+    private @org.apache.thrift.annotation.Nullable TGetTablesResp success; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -9342,9 +9297,8 @@ public class TCLIService {
       return this.success;
     }
 
-    public GetTables_result setSuccess(@org.apache.thrift.annotation.Nullable TGetTablesResp success) {
+    public void setSuccess(@org.apache.thrift.annotation.Nullable TGetTablesResp success) {
       this.success = success;
-      return this;
     }
 
     public void unsetSuccess() {
@@ -9550,8 +9504,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -9627,7 +9579,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetTableTypes_argsStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetTableTypes_argsTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetTableTypesReq req; // required
+    private @org.apache.thrift.annotation.Nullable TGetTableTypesReq req; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -9735,9 +9687,8 @@ public class TCLIService {
       return this.req;
     }
 
-    public GetTableTypes_args setReq(@org.apache.thrift.annotation.Nullable TGetTableTypesReq req) {
+    public void setReq(@org.apache.thrift.annotation.Nullable TGetTableTypesReq req) {
       this.req = req;
-      return this;
     }
 
     public void unsetReq() {
@@ -9944,8 +9895,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -10021,7 +9970,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetTableTypes_resultStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetTableTypes_resultTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetTableTypesResp success; // required
+    private @org.apache.thrift.annotation.Nullable TGetTableTypesResp success; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -10129,9 +10078,8 @@ public class TCLIService {
       return this.success;
     }
 
-    public GetTableTypes_result setSuccess(@org.apache.thrift.annotation.Nullable TGetTableTypesResp success) {
+    public void setSuccess(@org.apache.thrift.annotation.Nullable TGetTableTypesResp success) {
       this.success = success;
-      return this;
     }
 
     public void unsetSuccess() {
@@ -10337,8 +10285,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -10414,7 +10360,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetColumns_argsStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetColumns_argsTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetColumnsReq req; // required
+    private @org.apache.thrift.annotation.Nullable TGetColumnsReq req; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -10522,9 +10468,8 @@ public class TCLIService {
       return this.req;
     }
 
-    public GetColumns_args setReq(@org.apache.thrift.annotation.Nullable TGetColumnsReq req) {
+    public void setReq(@org.apache.thrift.annotation.Nullable TGetColumnsReq req) {
       this.req = req;
-      return this;
     }
 
     public void unsetReq() {
@@ -10731,8 +10676,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -10808,7 +10751,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetColumns_resultStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetColumns_resultTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetColumnsResp success; // required
+    private @org.apache.thrift.annotation.Nullable TGetColumnsResp success; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -10916,9 +10859,8 @@ public class TCLIService {
       return this.success;
     }
 
-    public GetColumns_result setSuccess(@org.apache.thrift.annotation.Nullable TGetColumnsResp success) {
+    public void setSuccess(@org.apache.thrift.annotation.Nullable TGetColumnsResp success) {
       this.success = success;
-      return this;
     }
 
     public void unsetSuccess() {
@@ -11124,8 +11066,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -11201,7 +11141,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetFunctions_argsStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetFunctions_argsTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetFunctionsReq req; // required
+    private @org.apache.thrift.annotation.Nullable TGetFunctionsReq req; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -11309,9 +11249,8 @@ public class TCLIService {
       return this.req;
     }
 
-    public GetFunctions_args setReq(@org.apache.thrift.annotation.Nullable TGetFunctionsReq req) {
+    public void setReq(@org.apache.thrift.annotation.Nullable TGetFunctionsReq req) {
       this.req = req;
-      return this;
     }
 
     public void unsetReq() {
@@ -11518,8 +11457,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -11595,7 +11532,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetFunctions_resultStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetFunctions_resultTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetFunctionsResp success; // required
+    private @org.apache.thrift.annotation.Nullable TGetFunctionsResp success; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -11703,9 +11640,8 @@ public class TCLIService {
       return this.success;
     }
 
-    public GetFunctions_result setSuccess(@org.apache.thrift.annotation.Nullable TGetFunctionsResp success) {
+    public void setSuccess(@org.apache.thrift.annotation.Nullable TGetFunctionsResp success) {
       this.success = success;
-      return this;
     }
 
     public void unsetSuccess() {
@@ -11911,8 +11847,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -11988,7 +11922,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetOperationStatus_argsStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetOperationStatus_argsTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetOperationStatusReq req; // required
+    private @org.apache.thrift.annotation.Nullable TGetOperationStatusReq req; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -12096,9 +12030,8 @@ public class TCLIService {
       return this.req;
     }
 
-    public GetOperationStatus_args setReq(@org.apache.thrift.annotation.Nullable TGetOperationStatusReq req) {
+    public void setReq(@org.apache.thrift.annotation.Nullable TGetOperationStatusReq req) {
       this.req = req;
-      return this;
     }
 
     public void unsetReq() {
@@ -12305,8 +12238,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -12382,7 +12313,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetOperationStatus_resultStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetOperationStatus_resultTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetOperationStatusResp success; // required
+    private @org.apache.thrift.annotation.Nullable TGetOperationStatusResp success; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -12490,9 +12421,8 @@ public class TCLIService {
       return this.success;
     }
 
-    public GetOperationStatus_result setSuccess(@org.apache.thrift.annotation.Nullable TGetOperationStatusResp success) {
+    public void setSuccess(@org.apache.thrift.annotation.Nullable TGetOperationStatusResp success) {
       this.success = success;
-      return this;
     }
 
     public void unsetSuccess() {
@@ -12698,8 +12628,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -12775,7 +12703,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new CancelOperation_argsStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new CancelOperation_argsTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TCancelOperationReq req; // required
+    private @org.apache.thrift.annotation.Nullable TCancelOperationReq req; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -12883,9 +12811,8 @@ public class TCLIService {
       return this.req;
     }
 
-    public CancelOperation_args setReq(@org.apache.thrift.annotation.Nullable TCancelOperationReq req) {
+    public void setReq(@org.apache.thrift.annotation.Nullable TCancelOperationReq req) {
       this.req = req;
-      return this;
     }
 
     public void unsetReq() {
@@ -13092,8 +13019,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -13169,7 +13094,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new CancelOperation_resultStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new CancelOperation_resultTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TCancelOperationResp success; // required
+    private @org.apache.thrift.annotation.Nullable TCancelOperationResp success; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -13277,9 +13202,8 @@ public class TCLIService {
       return this.success;
     }
 
-    public CancelOperation_result setSuccess(@org.apache.thrift.annotation.Nullable TCancelOperationResp success) {
+    public void setSuccess(@org.apache.thrift.annotation.Nullable TCancelOperationResp success) {
       this.success = success;
-      return this;
     }
 
     public void unsetSuccess() {
@@ -13485,8 +13409,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -13562,7 +13484,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new CloseOperation_argsStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new CloseOperation_argsTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TCloseOperationReq req; // required
+    private @org.apache.thrift.annotation.Nullable TCloseOperationReq req; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -13670,9 +13592,8 @@ public class TCLIService {
       return this.req;
     }
 
-    public CloseOperation_args setReq(@org.apache.thrift.annotation.Nullable TCloseOperationReq req) {
+    public void setReq(@org.apache.thrift.annotation.Nullable TCloseOperationReq req) {
       this.req = req;
-      return this;
     }
 
     public void unsetReq() {
@@ -13879,8 +13800,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -13956,7 +13875,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new CloseOperation_resultStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new CloseOperation_resultTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TCloseOperationResp success; // required
+    private @org.apache.thrift.annotation.Nullable TCloseOperationResp success; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -14064,9 +13983,8 @@ public class TCLIService {
       return this.success;
     }
 
-    public CloseOperation_result setSuccess(@org.apache.thrift.annotation.Nullable TCloseOperationResp success) {
+    public void setSuccess(@org.apache.thrift.annotation.Nullable TCloseOperationResp success) {
       this.success = success;
-      return this;
     }
 
     public void unsetSuccess() {
@@ -14272,8 +14190,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -14349,7 +14265,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetResultSetMetadata_argsStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetResultSetMetadata_argsTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetResultSetMetadataReq req; // required
+    private @org.apache.thrift.annotation.Nullable TGetResultSetMetadataReq req; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -14457,9 +14373,8 @@ public class TCLIService {
       return this.req;
     }
 
-    public GetResultSetMetadata_args setReq(@org.apache.thrift.annotation.Nullable TGetResultSetMetadataReq req) {
+    public void setReq(@org.apache.thrift.annotation.Nullable TGetResultSetMetadataReq req) {
       this.req = req;
-      return this;
     }
 
     public void unsetReq() {
@@ -14666,8 +14581,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -14743,7 +14656,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetResultSetMetadata_resultStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetResultSetMetadata_resultTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetResultSetMetadataResp success; // required
+    private @org.apache.thrift.annotation.Nullable TGetResultSetMetadataResp success; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -14851,9 +14764,8 @@ public class TCLIService {
       return this.success;
     }
 
-    public GetResultSetMetadata_result setSuccess(@org.apache.thrift.annotation.Nullable TGetResultSetMetadataResp success) {
+    public void setSuccess(@org.apache.thrift.annotation.Nullable TGetResultSetMetadataResp success) {
       this.success = success;
-      return this;
     }
 
     public void unsetSuccess() {
@@ -15059,8 +14971,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -15136,7 +15046,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new FetchResults_argsStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new FetchResults_argsTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TFetchResultsReq req; // required
+    private @org.apache.thrift.annotation.Nullable TFetchResultsReq req; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -15244,9 +15154,8 @@ public class TCLIService {
       return this.req;
     }
 
-    public FetchResults_args setReq(@org.apache.thrift.annotation.Nullable TFetchResultsReq req) {
+    public void setReq(@org.apache.thrift.annotation.Nullable TFetchResultsReq req) {
       this.req = req;
-      return this;
     }
 
     public void unsetReq() {
@@ -15453,8 +15362,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -15530,7 +15437,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new FetchResults_resultStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new FetchResults_resultTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TFetchResultsResp success; // required
+    private @org.apache.thrift.annotation.Nullable TFetchResultsResp success; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -15638,9 +15545,8 @@ public class TCLIService {
       return this.success;
     }
 
-    public FetchResults_result setSuccess(@org.apache.thrift.annotation.Nullable TFetchResultsResp success) {
+    public void setSuccess(@org.apache.thrift.annotation.Nullable TFetchResultsResp success) {
       this.success = success;
-      return this;
     }
 
     public void unsetSuccess() {
@@ -15846,8 +15752,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -15923,7 +15827,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetDelegationToken_argsStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetDelegationToken_argsTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetDelegationTokenReq req; // required
+    private @org.apache.thrift.annotation.Nullable TGetDelegationTokenReq req; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -16031,9 +15935,8 @@ public class TCLIService {
       return this.req;
     }
 
-    public GetDelegationToken_args setReq(@org.apache.thrift.annotation.Nullable TGetDelegationTokenReq req) {
+    public void setReq(@org.apache.thrift.annotation.Nullable TGetDelegationTokenReq req) {
       this.req = req;
-      return this;
     }
 
     public void unsetReq() {
@@ -16240,8 +16143,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -16317,7 +16218,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new GetDelegationToken_resultStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new GetDelegationToken_resultTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TGetDelegationTokenResp success; // required
+    private @org.apache.thrift.annotation.Nullable TGetDelegationTokenResp success; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -16425,9 +16326,8 @@ public class TCLIService {
       return this.success;
     }
 
-    public GetDelegationToken_result setSuccess(@org.apache.thrift.annotation.Nullable TGetDelegationTokenResp success) {
+    public void setSuccess(@org.apache.thrift.annotation.Nullable TGetDelegationTokenResp success) {
       this.success = success;
-      return this;
     }
 
     public void unsetSuccess() {
@@ -16633,8 +16533,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -16710,7 +16608,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new CancelDelegationToken_argsStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new CancelDelegationToken_argsTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TCancelDelegationTokenReq req; // required
+    private @org.apache.thrift.annotation.Nullable TCancelDelegationTokenReq req; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -16818,9 +16716,8 @@ public class TCLIService {
       return this.req;
     }
 
-    public CancelDelegationToken_args setReq(@org.apache.thrift.annotation.Nullable TCancelDelegationTokenReq req) {
+    public void setReq(@org.apache.thrift.annotation.Nullable TCancelDelegationTokenReq req) {
       this.req = req;
-      return this;
     }
 
     public void unsetReq() {
@@ -17027,8 +16924,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -17104,7 +16999,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new CancelDelegationToken_resultStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new CancelDelegationToken_resultTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TCancelDelegationTokenResp success; // required
+    private @org.apache.thrift.annotation.Nullable TCancelDelegationTokenResp success; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -17212,9 +17107,8 @@ public class TCLIService {
       return this.success;
     }
 
-    public CancelDelegationToken_result setSuccess(@org.apache.thrift.annotation.Nullable TCancelDelegationTokenResp success) {
+    public void setSuccess(@org.apache.thrift.annotation.Nullable TCancelDelegationTokenResp success) {
       this.success = success;
-      return this;
     }
 
     public void unsetSuccess() {
@@ -17420,8 +17314,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -17497,7 +17389,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new RenewDelegationToken_argsStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new RenewDelegationToken_argsTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TRenewDelegationTokenReq req; // required
+    private @org.apache.thrift.annotation.Nullable TRenewDelegationTokenReq req; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -17605,9 +17497,8 @@ public class TCLIService {
       return this.req;
     }
 
-    public RenewDelegationToken_args setReq(@org.apache.thrift.annotation.Nullable TRenewDelegationTokenReq req) {
+    public void setReq(@org.apache.thrift.annotation.Nullable TRenewDelegationTokenReq req) {
       this.req = req;
-      return this;
     }
 
     public void unsetReq() {
@@ -17814,8 +17705,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();
@@ -17891,7 +17780,7 @@ public class TCLIService {
     private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new RenewDelegationToken_resultStandardSchemeFactory();
     private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new RenewDelegationToken_resultTupleSchemeFactory();
 
-    public @org.apache.thrift.annotation.Nullable TRenewDelegationTokenResp success; // required
+    private @org.apache.thrift.annotation.Nullable TRenewDelegationTokenResp success; // required
 
     /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
     public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -17999,9 +17888,8 @@ public class TCLIService {
       return this.success;
     }
 
-    public RenewDelegationToken_result setSuccess(@org.apache.thrift.annotation.Nullable TRenewDelegationTokenResp success) {
+    public void setSuccess(@org.apache.thrift.annotation.Nullable TRenewDelegationTokenResp success) {
       this.success = success;
-      return this;
     }
 
     public void unsetSuccess() {
@@ -18207,8 +18095,6 @@ public class TCLIService {
             iprot.readFieldEnd();
           }
           iprot.readStructEnd();
-
-          // check for required fields of primitive type, which can't be checked in the validate method
           struct.validate();
         } finally {
           iprot.decrementRecursionDepth();

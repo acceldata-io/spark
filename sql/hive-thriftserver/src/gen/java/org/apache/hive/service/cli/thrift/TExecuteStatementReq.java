@@ -18,10 +18,10 @@ public class TExecuteStatementReq implements org.apache.thrift.TBase<TExecuteSta
   private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new TExecuteStatementReqStandardSchemeFactory();
   private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new TExecuteStatementReqTupleSchemeFactory();
 
-  public @org.apache.thrift.annotation.Nullable TSessionHandle sessionHandle; // required
-  public @org.apache.thrift.annotation.Nullable java.lang.String statement; // required
-  public @org.apache.thrift.annotation.Nullable java.util.Map<java.lang.String,java.lang.String> confOverlay; // optional
-  public boolean runAsync; // optional
+  private @org.apache.thrift.annotation.Nullable TSessionHandle sessionHandle; // required
+  private @org.apache.thrift.annotation.Nullable java.lang.String statement; // required
+  private @org.apache.thrift.annotation.Nullable java.util.Map<java.lang.String,java.lang.String> confOverlay; // optional
+  private boolean runAsync; // optional
 
   /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
   public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -166,9 +166,8 @@ public class TExecuteStatementReq implements org.apache.thrift.TBase<TExecuteSta
     return this.sessionHandle;
   }
 
-  public TExecuteStatementReq setSessionHandle(@org.apache.thrift.annotation.Nullable TSessionHandle sessionHandle) {
+  public void setSessionHandle(@org.apache.thrift.annotation.Nullable TSessionHandle sessionHandle) {
     this.sessionHandle = sessionHandle;
-    return this;
   }
 
   public void unsetSessionHandle() {
@@ -191,9 +190,8 @@ public class TExecuteStatementReq implements org.apache.thrift.TBase<TExecuteSta
     return this.statement;
   }
 
-  public TExecuteStatementReq setStatement(@org.apache.thrift.annotation.Nullable java.lang.String statement) {
+  public void setStatement(@org.apache.thrift.annotation.Nullable java.lang.String statement) {
     this.statement = statement;
-    return this;
   }
 
   public void unsetStatement() {
@@ -227,9 +225,8 @@ public class TExecuteStatementReq implements org.apache.thrift.TBase<TExecuteSta
     return this.confOverlay;
   }
 
-  public TExecuteStatementReq setConfOverlay(@org.apache.thrift.annotation.Nullable java.util.Map<java.lang.String,java.lang.String> confOverlay) {
+  public void setConfOverlay(@org.apache.thrift.annotation.Nullable java.util.Map<java.lang.String,java.lang.String> confOverlay) {
     this.confOverlay = confOverlay;
-    return this;
   }
 
   public void unsetConfOverlay() {
@@ -251,10 +248,9 @@ public class TExecuteStatementReq implements org.apache.thrift.TBase<TExecuteSta
     return this.runAsync;
   }
 
-  public TExecuteStatementReq setRunAsync(boolean runAsync) {
+  public void setRunAsync(boolean runAsync) {
     this.runAsync = runAsync;
     setRunAsyncIsSet(true);
-    return this;
   }
 
   public void unsetRunAsync() {
@@ -532,12 +528,14 @@ public class TExecuteStatementReq implements org.apache.thrift.TBase<TExecuteSta
 
   public void validate() throws org.apache.thrift.TException {
     // check for required fields
-    if (sessionHandle == null) {
-      throw new org.apache.thrift.protocol.TProtocolException("Required field 'sessionHandle' was not present! Struct: " + toString());
+    if (!isSetSessionHandle()) {
+      throw new org.apache.thrift.protocol.TProtocolException("Required field 'sessionHandle' is unset! Struct:" + toString());
     }
-    if (statement == null) {
-      throw new org.apache.thrift.protocol.TProtocolException("Required field 'statement' was not present! Struct: " + toString());
+
+    if (!isSetStatement()) {
+      throw new org.apache.thrift.protocol.TProtocolException("Required field 'statement' is unset! Struct:" + toString());
     }
+
     // check for sub-struct validity
     if (sessionHandle != null) {
       sessionHandle.validate();
@@ -635,8 +633,6 @@ public class TExecuteStatementReq implements org.apache.thrift.TBase<TExecuteSta
           iprot.readFieldEnd();
         }
         iprot.readStructEnd();
-
-        // check for required fields of primitive type, which can't be checked in the validate method
         struct.validate();
       } finally {
         iprot.decrementRecursionDepth();

@@ -17,9 +17,9 @@ public class TRowSet implements org.apache.thrift.TBase<TRowSet, TRowSet._Fields
   private static final org.apache.thrift.scheme.SchemeFactory STANDARD_SCHEME_FACTORY = new TRowSetStandardSchemeFactory();
   private static final org.apache.thrift.scheme.SchemeFactory TUPLE_SCHEME_FACTORY = new TRowSetTupleSchemeFactory();
 
-  public long startRowOffset; // required
-  public @org.apache.thrift.annotation.Nullable java.util.List<TRow> rows; // required
-  public @org.apache.thrift.annotation.Nullable java.util.List<TColumn> columns; // optional
+  private long startRowOffset; // required
+  private @org.apache.thrift.annotation.Nullable java.util.List<TRow> rows; // required
+  private @org.apache.thrift.annotation.Nullable java.util.List<TColumn> columns; // optional
 
   /** The set of fields this struct contains, along with convenience methods for finding and manipulating them. */
   public enum _Fields implements org.apache.thrift.TFieldIdEnum {
@@ -160,10 +160,9 @@ public class TRowSet implements org.apache.thrift.TBase<TRowSet, TRowSet._Fields
     return this.startRowOffset;
   }
 
-  public TRowSet setStartRowOffset(long startRowOffset) {
+  public void setStartRowOffset(long startRowOffset) {
     this.startRowOffset = startRowOffset;
     setStartRowOffsetIsSet(true);
-    return this;
   }
 
   public void unsetStartRowOffset() {
@@ -200,9 +199,8 @@ public class TRowSet implements org.apache.thrift.TBase<TRowSet, TRowSet._Fields
     return this.rows;
   }
 
-  public TRowSet setRows(@org.apache.thrift.annotation.Nullable java.util.List<TRow> rows) {
+  public void setRows(@org.apache.thrift.annotation.Nullable java.util.List<TRow> rows) {
     this.rows = rows;
-    return this;
   }
 
   public void unsetRows() {
@@ -241,9 +239,8 @@ public class TRowSet implements org.apache.thrift.TBase<TRowSet, TRowSet._Fields
     return this.columns;
   }
 
-  public TRowSet setColumns(@org.apache.thrift.annotation.Nullable java.util.List<TColumn> columns) {
+  public void setColumns(@org.apache.thrift.annotation.Nullable java.util.List<TColumn> columns) {
     this.columns = columns;
-    return this;
   }
 
   public void unsetColumns() {
@@ -475,10 +472,14 @@ public class TRowSet implements org.apache.thrift.TBase<TRowSet, TRowSet._Fields
 
   public void validate() throws org.apache.thrift.TException {
     // check for required fields
-    // alas, we cannot check 'startRowOffset' because it's a primitive and you chose the non-beans generator.
-    if (rows == null) {
-      throw new org.apache.thrift.protocol.TProtocolException("Required field 'rows' was not present! Struct: " + toString());
+    if (!isSetStartRowOffset()) {
+      throw new org.apache.thrift.protocol.TProtocolException("Required field 'startRowOffset' is unset! Struct:" + toString());
     }
+
+    if (!isSetRows()) {
+      throw new org.apache.thrift.protocol.TProtocolException("Required field 'rows' is unset! Struct:" + toString());
+    }
+
     // check for sub-struct validity
   }
 
@@ -574,11 +575,6 @@ public class TRowSet implements org.apache.thrift.TBase<TRowSet, TRowSet._Fields
           iprot.readFieldEnd();
         }
         iprot.readStructEnd();
-
-        // check for required fields of primitive type, which can't be checked in the validate method
-        if (!struct.isSetStartRowOffset()) {
-          throw new org.apache.thrift.protocol.TProtocolException("Required field 'startRowOffset' was not found in serialized data! Struct: " + toString());
-        }
         struct.validate();
       } finally {
         iprot.decrementRecursionDepth();
