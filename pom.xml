@@ -211,6 +211,12 @@
     <maven-antrun.version>1.8</maven-antrun.version>
     <commons-crypto.version>1.0.0</commons-crypto.version>
     <!--
+      okhttp and logging-interceptor come in through io.fabric8:kubernetes-client.
+      3.14.9 is the last okhttp 3.x release. okhttp 4.x is a Kotlin rewrite that
+      kubernetes-client 4.x does not support.
+    -->
+    <okhttp3.version>3.14.9</okhttp3.version>
+    <!--
     If you are changing Arrow version specification, please check ./python/pyspark/sql/utils.py,
     ./python/run-tests.py and ./python/setup.py too.
     -->
@@ -2102,6 +2108,16 @@
         <groupId>org.yaml</groupId>
         <artifactId>snakeyaml</artifactId>
         <version>1.33</version>
+      </dependency>
+      <dependency>
+        <groupId>com.squareup.okhttp3</groupId>
+        <artifactId>okhttp</artifactId>
+        <version>${okhttp3.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>com.squareup.okhttp3</groupId>
+        <artifactId>logging-interceptor</artifactId>
+        <version>${okhttp3.version}</version>
       </dependency>
       <dependency>
         <groupId>org.apache.arrow</groupId>
